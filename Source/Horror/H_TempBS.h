@@ -4,12 +4,18 @@
 
 #include "CoreMinimal.h"
 
+#include "H_TempBS.generated.h"
+
 /**
  * 
  */
-class HORROR_API H_TempBS
+UCLASS()
+class HORROR_API UH_TempBS : public UObject
 {
 public:
-	H_TempBS();
-	~H_TempBS();
+	GENERATED_BODY()
+
+public:
+	UH_TempBS();
+	~UH_TempBS();
 };

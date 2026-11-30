@@ -3,10 +3,11 @@
 
 #include "H_TempBS.h"
 
-H_TempBS::H_TempBS()
+UH_TempBS::UH_TempBS()
 {
+	// igor nie komentuj :3
 }
 
-H_TempBS::~H_TempBS()
+UH_TempBS::~UH_TempBS()
 {
 }
