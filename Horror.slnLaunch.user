@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Intermediate\\ProjectFiles\\UE5.vcxproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Intermediate\\ProjectFiles\\Horror.vcxproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
