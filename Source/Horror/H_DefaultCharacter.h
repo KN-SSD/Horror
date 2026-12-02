@@ -26,4 +26,13 @@ public:
 	// Called to bind functionality to input
 	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
 
+public:
+	UPROPERTY(BlueprintReadOnly)
+	int closeLights = 0;
+	UPROPERTY(BlueprintReadOnly)
+	float sanity = 1.0f;
+	UPROPERTY(EditDefaultsOnly)
+	float sanityDrainSpeed = 0.05f;
+	UPROPERTY(EditDefaultsOnly)
+	float sanityRecoverSpeed = 0.15f;
 };

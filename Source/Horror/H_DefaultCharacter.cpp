@@ -23,6 +23,7 @@ void AH_DefaultCharacter::Tick(float DeltaTime)
 {
 	Super::Tick(DeltaTime);
 
+	sanity = FMath::Clamp(sanity + (DeltaTime * (closeLights > 0 ? sanityRecoverSpeed : -sanityDrainSpeed)), 0, 1);
 }
 
 // Called to bind functionality to input
